@@ -155,7 +155,7 @@ export const projects: Project[] = [
 export const headlines = {
   top: {
     section: 'Cybersecurity · National hackathon',
-    title: 'Team KAIZEN wins first prize at Hack On Track 🥇',
+    title: '1,000+ teams entered. KAIZEN took home the gold.',
     dateline: 'Vashi',
     body: 'Competing in cybersecurity, Team KAIZEN took first place at Hack On Track, a national 24-hour hackathon hosted by FCRIT College. The team represented the Department of Information Technology at K. K. Wagh Institute of Engineering Education & Research (KKWIEER), Nashik.',
     journey: 'More than 1,000 teams entered. KAIZEN made the top 200 in round two, cleared the remaining rounds and faced 20 finalist teams to win the title.',

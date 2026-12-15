@@ -2,6 +2,14 @@ import { motion } from 'motion/react'
 import { headlines, person } from '../data'
 import { Heading } from './Bits'
 
+const [winPhoto] = Object.values(
+  import.meta.glob<string>('../assets/kaizen.{jpg,jpeg,png,webp}', {
+    eager: true,
+    import: 'default',
+    query: '?url',
+  }),
+)
+
 export function Highlights() {
   const { top, lead, side } = headlines
   return (
@@ -32,6 +40,11 @@ export function Highlights() {
         <div className="story story-lead story-top">
           <p className="story-section">{top.section}</p>
           <h3>{top.title}</h3>
+          {winPhoto && (
+            <figure className="press-photo">
+              <img src={winPhoto} alt="Team KAIZEN receiving the ₹25,000 first prize at Hack On Track" width="1280" height="722" loading="lazy" />
+            </figure>
+          )}
           <p><strong>{top.dateline}.</strong> {top.body}</p>
           <p>{top.journey}</p>
         </div>

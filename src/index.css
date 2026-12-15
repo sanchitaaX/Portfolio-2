@@ -1458,6 +1458,22 @@ a {
   background: #fff;
 }
 
+.story-top .press-photo {
+  width: 48%;
+  justify-self: center;
+}
+
+@media (max-width: 47.99rem) {
+  .story-top .press-photo {
+    width: 100%;
+  }
+
+  .story-top:has(.press-photo) + .paper-body .press-photo {
+    width: 82%;
+    justify-self: center;
+  }
+}
+
 .press-photo img {
   width: 100%;
   height: auto;

@@ -3,7 +3,7 @@ import { headlines, person } from '../data'
 import { Heading } from './Bits'
 
 export function Highlights() {
-  const { lead, side } = headlines
+  const { top, lead, side } = headlines
   return (
     <section className="section news" id="highlights">
       <Heading eyebrow="Making headlines" text="Highlights." />
@@ -28,6 +28,13 @@ export function Highlights() {
             <span>2026</span>
           </p>
         </header>
+
+        <div className="story story-lead story-top">
+          <p className="story-section">{top.section}</p>
+          <h3>{top.title}</h3>
+          <p><strong>{top.dateline}.</strong> {top.body}</p>
+          <p>{top.journey}</p>
+        </div>
 
         <div className="paper-body">
           <div className="story story-lead">

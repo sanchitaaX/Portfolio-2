@@ -135,21 +135,6 @@ export const projects: Project[] = [
     live: 'https://wealth-iq-tau.vercel.app/',
   },
   {
-    name: 'Last Minute Life Saver',
-    kind: 'AI productivity companion',
-    blurb:
-      'A proactive productivity companion that helps you plan, prioritize and finish tasks before deadlines are missed. Not a passive reminder app.',
-    points: [
-      'Scores every task by urgency, impact, effort and dependencies',
-      'Auto-schedules the day into open calendar slots',
-      'Dashboard, Kanban, calendar, goals and AI chat, with voice input',
-    ],
-    stack: ['HTML', 'JavaScript', 'Tailwind CSS', 'Web Speech API', 'localStorage'],
-    image: '/img/lifesaver.webp',
-    alt: 'Last Minute Life Saver welcome screen: “Your proactive AI co-pilot.”',
-    repo: 'https://github.com/sanchitaaX/Last-minute-Life-saver',
-  },
-  {
     name: 'ID Frame Generator',
     kind: 'Hacker House Goa 2026, task #1',
     blurb:
@@ -168,6 +153,13 @@ export const projects: Project[] = [
 ]
 
 export const headlines = {
+  top: {
+    section: 'Cybersecurity · National hackathon',
+    title: 'Team KAIZEN wins first prize at Hack On Track 🥇',
+    dateline: 'Vashi',
+    body: 'Competing in cybersecurity, Team KAIZEN took first place at Hack On Track, a national 24-hour hackathon hosted by FCRIT College. The team represented the Department of Information Technology at K. K. Wagh Institute of Engineering Education & Research (KKWIEER), Nashik.',
+    journey: 'More than 1,000 teams entered. KAIZEN made the top 200 in round two, cleared the remaining rounds and faced 20 finalist teams to win the title.',
+  },
   lead: {
     section: 'Hackathons',
     title: 'Mental health chatbot takes Best Startup title at Codesphere 2026',

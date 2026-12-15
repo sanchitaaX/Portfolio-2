@@ -1384,6 +1384,17 @@ a {
   text-transform: uppercase;
 }
 
+.story-top {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid currentColor;
+  text-wrap: pretty;
+}
+
+.story-top h3 {
+  text-wrap: balance;
+}
+
 .paper-body {
   display: grid;
   grid-template-columns: 1.7fr 1fr;

@@ -19,7 +19,7 @@ export const person = {
 export const identity = {
   src: '/img/identity.jpg',
   // Fitted so crown, eyes and chin land on the mask's crown (3%), lenses (39%) and chin (67%).
-  left: '13.9%',
+  left: '14.4%',
   top: '-15.7%',
   width: '69.1%',
   backdrop: '#30373c', // fills any gap around the photo inside the suit outline

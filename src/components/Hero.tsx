@@ -152,9 +152,11 @@ export function Hero() {
           <Button href={person.github} variant="ink" icon="github" external>
             GitHub
           </Button>
-          <Button variant="mask" icon="eyes" onClick={toggleMask} pressed={unmasked}>
-            {unmasked ? 'Mask up' : 'Unmask'}
-          </Button>
+          <div style={{ flexBasis: '100%' }}>
+            <Button variant="mask" icon="eyes" onClick={toggleMask} pressed={unmasked}>
+              {unmasked ? 'Mask up' : 'Unmask'}
+            </Button>
+          </div>
         </motion.div>
 
         <motion.p

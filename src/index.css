@@ -469,8 +469,6 @@ a {
 }
 
 .identity img {
-  transform-origin: 53% 30.3%;
-  rotate: -3deg;
   position: absolute;
   max-width: none;
   height: auto;
@@ -578,12 +576,6 @@ a {
   }
 }
 
-@media (aspect-ratio > 3/2) and (width > 56rem) {
-  .hero-actions {
-    max-width: calc(49vw - var(--gutter) - var(--hero-h) * 0.22);
-  }
-}
-
 /* portrait and narrow screens: the mask on top, the name below it */
 @media (max-aspect-ratio: 3/2), (max-width: 56rem) {
   .stage {
@@ -609,24 +601,6 @@ a {
 
   .hero-web-br {
     display: none;
-  }
-}
-
-/* Keep the name and wrapped controls below the chin on short phones. */
-@media (max-width: 56rem) {
-  .hero {
-    height: auto;
-    min-height: var(--hero-h);
-    padding-top: calc(var(--hero-h) * 0.54);
-    display: grid;
-    align-items: end;
-  }
-
-  .hero-copy {
-    position: relative;
-    inset: auto;
-    margin: 0 var(--gutter) clamp(1.5rem, 5svh, 3.5rem);
-    min-width: 0;
   }
 }
 

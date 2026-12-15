@@ -15,13 +15,13 @@ export const person = {
 
 // The photo behind the mask (public/img/identity.jpg, 720 × 1028). To swap it, replace the
 // file, then nudge left / top / width until the eyes sit behind the lenses.
-// Percentages of the hero image (1600 × 893): lenses sit at 37% down, the chin at 65%.
+// Percentages of the hero image (1600 × 893): lenses sit at 39% down, the chin at 67%.
 export const identity = {
   src: '/img/identity.jpg',
-  // Fitted so crown, eyes and chin land on the mask's crown (3%), lenses (37%) and chin (65%).
-  left: '14.8%',
-  top: '-14.65%',
-  width: '66.5%',
+  // Fitted so crown, eyes and chin land on the mask's crown (3%), lenses (39%) and chin (67%).
+  left: '13.9%',
+  top: '-15.7%',
+  width: '69.1%',
   backdrop: '#30373c', // fills any gap around the photo inside the suit outline
   face: '50% 0%', // object-position for the square crop on the ID card
 }

@@ -21,7 +21,7 @@ export function Hero() {
   const sy = useSpring(y, { stiffness: 260, damping: 28, mass: 0.6 })
   const sr = useSpring(radius, { stiffness: 90, damping: 20 })
   const hole = useTransform(sr, (v) => Math.max(0, v))
-  const core = useTransform(hole, (v) => v * 0.78)
+  const core = useTransform(hole, (v) => v * 0.62)
   const mask = useMotionTemplate`radial-gradient(circle at ${sx}px ${sy}px, transparent 0, transparent ${core}px, #000 ${hole}px)`
   const lensSize = useTransform(hole, (v) => v * 2)
   const lensOpacity = useTransform(hole, [0, 40, 420, 700], [0, 1, 1, 0])
@@ -31,7 +31,7 @@ export function Hero() {
     if (!box || unmasked) return
     x.set(e.clientX - box.left)
     y.set(e.clientY - box.top)
-    radius.set(box.height * 0.28)
+    radius.set(box.height * 0.2)
   }
 
   function rest() {

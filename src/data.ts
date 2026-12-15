@@ -103,6 +103,22 @@ export const projects: Project[] = [
     live: 'https://mindsense-ai.vercel.app/',
   },
   {
+    name: 'Provn',
+    kind: 'AI code security review',
+    blurb:
+      'Provn reviews GitHub commits for security issues and shows developers how to fix them.',
+    points: [
+      'Explains each finding in plain language',
+      'Shows test results before and after the proposed fix',
+      'Opens a pull request only when the developer approves',
+    ],
+    stack: ['Python', 'FastAPI', 'Jinja2', 'Bandit', 'pytest'],
+    image: '/img/provn.webp',
+    alt: 'Provn sign-in page with a sample commit review and test results',
+    repo: 'https://github.com/sanchitaaX/Provn',
+    live: 'https://provn-green-six.vercel.app/',
+  },
+  {
     name: 'WealthIQ',
     kind: 'Gamified personal finance',
     blurb:
